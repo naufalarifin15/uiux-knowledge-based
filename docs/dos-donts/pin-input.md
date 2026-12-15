@@ -1,4 +1,4 @@
-# Pin
+# Pin Input
 
 ## Function & When to Use
 Pin is a segmented input where each character gets its own box. It is used for short codes that the user types in character by character, such as an OTP (one-time password), a PIN, a verification code, or a password-like code. The number of boxes is adjustable to fit the needs of the project.
